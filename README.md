@@ -206,7 +206,7 @@ Detailed instructions on reproducing the model is explained in [build_DITTO.md](
 ## Download DITTO DB (Precomputed scores)
 
 Precomputed scores for all possible SNVs and known Indels from gnomADv3.0 in main chromosomes in hg38 reference genome
-are available to download here - <https://s3.lts.rc.uab.edu/cgds-public/dittodb/dittodb.html>
+are available for download via OpenCRAVAT here - <http://store.opencravat.org/modules/ditto/0.0.1/ditto.data.zip>
 
 ## How to cite?
 
